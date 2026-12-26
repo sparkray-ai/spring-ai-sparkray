@@ -40,7 +40,7 @@ class SparkRayImageModelTest {
                 .model("black-forest-labs/flux-2-pro/text-to-image")
                 .width(1024)
                 .height(1024)
-                .N(2)
+                .n(2)
                 .build());
 
     CreateTaskRequest req = model.toTaskRequest(prompt);
